@@ -1,0 +1,76 @@
+{
+  "name": "ea-plantuml-archimate",
+  "displayName": "EA PlantUML (ArchiMate)",
+  "description": "Enterprise Architecture toolkit for PlantUML ArchiMate: full macro support, hover docs (ES/EN), snippets and smart completions.",
+  "version": "1.0.0",
+  "publisher": "maruamallo",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:plantuml",
+    "onLanguage:puml"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "plantuml",
+        "path": "./snippets/plantuml-archimate.code-snippets"
+      }
+    ],
+    "configuration": {
+      "title": "EA ArchiMate Hover",
+      "properties": {
+        "eaArchiMateHover.language": {
+          "type": "string",
+          "enum": [
+            "auto",
+            "es",
+            "en"
+          ],
+          "default": "auto",
+          "description": "Language for hover docs (auto uses VS Code UI language)."
+        },
+        "eaArchiMateHover.enableCompletions": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable basic completions for ArchiMate macros."
+        },
+        "eaArchiMateHover.enableHover": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable hover documentation for ArchiMate macros."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/maruamallo/ea-plantuml-archimate"
+  },
+  "bugs": {
+    "url": "https://github.com/maruamallo/ea-plantuml-archimate/issues"
+  },
+  "homepage": "https://maruamallo.com",
+  "license": "MIT",
+  "keywords": [
+    "archimate",
+    "plantuml",
+    "enterprise-architecture",
+    "ea",
+    "architecture",
+    "modeling"
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+  "ArchiMate Diagram Template": {
+    "prefix": "arch",
+    "body": [
+      "@startuml",
+      "!include <archimate/Archimate>",
+      "title ${1:Nombre del Diagrama}",
+      "",
+      "' --- Elementos ---",
+      "",
+      "",
+      "' --- Relaciones ---",
+      "",
+      "",
+      "@enduml"
+    ],
+    "description": "Base template for ArchiMate diagram"
+  },
+  "Strategy Capability": {
+    "prefix": "cap",
+    "body": [
+      "Strategy_Capability(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Strategy Capability"
+  },
+  "Business Actor": {
+    "prefix": "ba",
+    "body": [
+      "Business_Actor(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Business Actor"
+  },
+  "Business Role": {
+    "prefix": "br",
+    "body": [
+      "Business_Role(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Business Role"
+  },
+  "Business Process": {
+    "prefix": "bp",
+    "body": [
+      "Business_Process(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Business Process"
+  },
+  "Business Service": {
+    "prefix": "bs",
+    "body": [
+      "Business_Service(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Business Service"
+  },
+  "Application Component": {
+    "prefix": "ac",
+    "body": [
+      "Application_Component(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Application Component"
+  },
+  "Application Service": {
+    "prefix": "as",
+    "body": [
+      "Application_Service(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Application Service"
+  },
+  "Data Object": {
+    "prefix": "do",
+    "body": [
+      "Data_Object(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Data Object"
+  },
+  "Technology Node": {
+    "prefix": "tn",
+    "body": [
+      "Technology_Node(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Technology Node"
+  },
+  "Technology Service": {
+    "prefix": "ts",
+    "body": [
+      "Technology_Service(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate Technology Service"
+  },
+  "System Software": {
+    "prefix": "ss",
+    "body": [
+      "System_Software(${1:ID}, ${2:Nombre})"
+    ],
+    "description": "ArchiMate System Software"
+  },
+  "Serving Relationship": {
+    "prefix": "rs",
+    "body": [
+      "Rel_Serving(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Serving Relationship"
+  },
+  "Realization Relationship": {
+    "prefix": "rr",
+    "body": [
+      "Rel_Realization(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Realization Relationship"
+  },
+  "Assignment Relationship": {
+    "prefix": "ra",
+    "body": [
+      "Rel_Assignment(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Assignment Relationship"
+  },
+  "Flow Relationship": {
+    "prefix": "rf",
+    "body": [
+      "Rel_Flow(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Flow Relationship"
+  },
+  "Grouping": {
+    "prefix": "grp",
+    "body": [
+      "Grouping(${1:ID}, ${2:Nombre}) {",
+      "  ${3:// contenido}",
+      "}"
+    ],
+    "description": "PlantUML grouping container for layout/columns"
+  },
+  "Group": {
+    "prefix": "group",
+    "body": [
+      "Group(${1:ID}, ${2:Nombre}) {",
+      "  ${3:// contenido}",
+      "}"
+    ],
+    "description": "PlantUML group container (if supported by your stdlib)"
+  },
+  "Association Relationship": {
+    "prefix": "rassoc",
+    "body": [
+      "Rel_Association(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Association Relationship"
+  },
+  "Composition Relationship": {
+    "prefix": "rcomp",
+    "body": [
+      "Rel_Composition(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Composition Relationship"
+  },
+  "Aggregation Relationship": {
+    "prefix": "ragg",
+    "body": [
+      "Rel_Aggregation(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Aggregation Relationship"
+  },
+  "Triggering Relationship": {
+    "prefix": "rtrg",
+    "body": [
+      "Rel_Triggering(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Triggering Relationship"
+  },
+  "Access Relationship": {
+    "prefix": "racc",
+    "body": [
+      "Rel_Access(${1:origen}, ${2:destino}, ${3:label})"
+    ],
+    "description": "ArchiMate Access Relationship (read/write)"
+  },
+  "Application_Collaboration (full)": {
+    "prefix": "Application_Collaboration",
+    "body": [
+      "Application_Collaboration(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Collaboration"
+  },
+  "Application_Component (full)": {
+    "prefix": "Application_Component",
+    "body": [
+      "Application_Component(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Component"
+  },
+  "Application_DataObject (full)": {
+    "prefix": "Application_DataObject",
+    "body": [
+      "Application_DataObject(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_DataObject"
+  },
+  "Application_Event (full)": {
+    "prefix": "Application_Event",
+    "body": [
+      "Application_Event(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Event"
+  },
+  "Application_Function (full)": {
+    "prefix": "Application_Function",
+    "body": [
+      "Application_Function(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Function"
+  },
+  "Application_Interaction (full)": {
+    "prefix": "Application_Interaction",
+    "body": [
+      "Application_Interaction(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Interaction"
+  },
+  "Application_Interface (full)": {
+    "prefix": "Application_Interface",
+    "body": [
+      "Application_Interface(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Interface"
+  },
+  "Application_Process (full)": {
+    "prefix": "Application_Process",
+    "body": [
+      "Application_Process(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Process"
+  },
+  "Application_Service (full)": {
+    "prefix": "Application_Service",
+    "body": [
+      "Application_Service(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Application_Service"
+  },
+  "Boundary (full)": {
+    "prefix": "Boundary",
+    "body": [
+      "Boundary(${1:e_alias}, ${2:e_label}) {",
+      "  ${3:// contenido}",
+      "}"
+    ],
+    "description": "ArchiMate-PlantUML macro: Boundary"
+  },
+  "Business_Actor (full)": {
+    "prefix": "Business_Actor",
+    "body": [
+      "Business_Actor(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Actor"
+  },
+  "Business_Collaboration (full)": {
+    "prefix": "Business_Collaboration",
+    "body": [
+      "Business_Collaboration(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Collaboration"
+  },
+  "Business_Contract (full)": {
+    "prefix": "Business_Contract",
+    "body": [
+      "Business_Contract(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Contract"
+  },
+  "Business_Event (full)": {
+    "prefix": "Business_Event",
+    "body": [
+      "Business_Event(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Event"
+  },
+  "Business_Function (full)": {
+    "prefix": "Business_Function",
+    "body": [
+      "Business_Function(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Function"
+  },
+  "Business_Interaction (full)": {
+    "prefix": "Business_Interaction",
+    "body": [
+      "Business_Interaction(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Interaction"
+  },
+  "Business_Interface (full)": {
+    "prefix": "Business_Interface",
+    "body": [
+      "Business_Interface(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Interface"
+  },
+  "Business_Location (full)": {
+    "prefix": "Business_Location",
+    "body": [
+      "Business_Location(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Location"
+  },
+  "Business_Object (full)": {
+    "prefix": "Business_Object",
+    "body": [
+      "Business_Object(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Object"
+  },
+  "Business_Process (full)": {
+    "prefix": "Business_Process",
+    "body": [
+      "Business_Process(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Process"
+  },
+  "Business_Product (full)": {
+    "prefix": "Business_Product",
+    "body": [
+      "Business_Product(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Product"
+  },
+  "Business_Representation (full)": {
+    "prefix": "Business_Representation",
+    "body": [
+      "Business_Representation(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Representation"
+  },
+  "Business_Role (full)": {
+    "prefix": "Business_Role",
+    "body": [
+      "Business_Role(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Role"
+  },
+  "Business_Service (full)": {
+    "prefix": "Business_Service",
+    "body": [
+      "Business_Service(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Business_Service"
+  },
+  "Group (full)": {
+    "prefix": "Group",
+    "body": [
+      "Group(${1:alias}, ${2:label}) {",
+      "  ${3:// contenido}",
+      "}"
+    ],
+    "description": "ArchiMate-PlantUML macro: Group"
+  },
+  "Grouping (full)": {
+    "prefix": "Grouping",
+    "body": [
+      "Grouping(${1:alias}, ${2:label}) {",
+      "  ${3:// contenido}",
+      "}"
+    ],
+    "description": "ArchiMate-PlantUML macro: Grouping"
+  },
+  "Implementation_Deliverable (full)": {
+    "prefix": "Implementation_Deliverable",
+    "body": [
+      "Implementation_Deliverable(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Implementation_Deliverable"
+  },
+  "Implementation_Event (full)": {
+    "prefix": "Implementation_Event",
+    "body": [
+      "Implementation_Event(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Implementation_Event"
+  },
+  "Implementation_Gap (full)": {
+    "prefix": "Implementation_Gap",
+    "body": [
+      "Implementation_Gap(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Implementation_Gap"
+  },
+  "Implementation_Plateau (full)": {
+    "prefix": "Implementation_Plateau",
+    "body": [
+      "Implementation_Plateau(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Implementation_Plateau"
+  },
+  "Implementation_WorkPackage (full)": {
+    "prefix": "Implementation_WorkPackage",
+    "body": [
+      "Implementation_WorkPackage(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Implementation_WorkPackage"
+  },
+  "Junction_And (full)": {
+    "prefix": "Junction_And",
+    "body": [
+      "Junction_And(${1:alias}, ${2:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Junction_And"
+  },
+  "Junction_Or (full)": {
+    "prefix": "Junction_Or",
+    "body": [
+      "Junction_Or(${1:alias}, ${2:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Junction_Or"
+  },
+  "Lay_D (full)": {
+    "prefix": "Lay_D",
+    "body": [
+      "Lay_D(${1:e_from}, ${2:e_to})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Lay_D"
+  },
+  "Lay_L (full)": {
+    "prefix": "Lay_L",
+    "body": [
+      "Lay_L(${1:e_from}, ${2:e_to})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Lay_L"
+  },
+  "Lay_R (full)": {
+    "prefix": "Lay_R",
+    "body": [
+      "Lay_R(${1:e_from}, ${2:e_to})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Lay_R"
+  },
+  "Lay_U (full)": {
+    "prefix": "Lay_U",
+    "body": [
+      "Lay_U(${1:e_from}, ${2:e_to})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Lay_U"
+  },
+  "Motivation_Assessment (full)": {
+    "prefix": "Motivation_Assessment",
+    "body": [
+      "Motivation_Assessment(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Assessment"
+  },
+  "Motivation_Constraint (full)": {
+    "prefix": "Motivation_Constraint",
+    "body": [
+      "Motivation_Constraint(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Constraint"
+  },
+  "Motivation_Driver (full)": {
+    "prefix": "Motivation_Driver",
+    "body": [
+      "Motivation_Driver(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Driver"
+  },
+  "Motivation_Goal (full)": {
+    "prefix": "Motivation_Goal",
+    "body": [
+      "Motivation_Goal(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Goal"
+  },
+  "Motivation_Meaning (full)": {
+    "prefix": "Motivation_Meaning",
+    "body": [
+      "Motivation_Meaning(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Meaning"
+  },
+  "Motivation_Outcome (full)": {
+    "prefix": "Motivation_Outcome",
+    "body": [
+      "Motivation_Outcome(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Outcome"
+  },
+  "Motivation_Principle (full)": {
+    "prefix": "Motivation_Principle",
+    "body": [
+      "Motivation_Principle(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Principle"
+  },
+  "Motivation_Requirement (full)": {
+    "prefix": "Motivation_Requirement",
+    "body": [
+      "Motivation_Requirement(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Requirement"
+  },
+  "Motivation_Stakeholder (full)": {
+    "prefix": "Motivation_Stakeholder",
+    "body": [
+      "Motivation_Stakeholder(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Stakeholder"
+  },
+  "Motivation_Value (full)": {
+    "prefix": "Motivation_Value",
+    "body": [
+      "Motivation_Value(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Motivation_Value"
+  },
+  "Other_Grouping (full)": {
+    "prefix": "Other_Grouping",
+    "body": [
+      "Other_Grouping(${1:alias}, ${2:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Other_Grouping"
+  },
+  "Other_Location (full)": {
+    "prefix": "Other_Location",
+    "body": [
+      "Other_Location(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Other_Location"
+  },
+  "Physical_DistributionNetwork (full)": {
+    "prefix": "Physical_DistributionNetwork",
+    "body": [
+      "Physical_DistributionNetwork(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Physical_DistributionNetwork"
+  },
+  "Physical_Equipment (full)": {
+    "prefix": "Physical_Equipment",
+    "body": [
+      "Physical_Equipment(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Physical_Equipment"
+  },
+  "Physical_Facility (full)": {
+    "prefix": "Physical_Facility",
+    "body": [
+      "Physical_Facility(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Physical_Facility"
+  },
+  "Physical_Material (full)": {
+    "prefix": "Physical_Material",
+    "body": [
+      "Physical_Material(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Physical_Material"
+  },
+  "Rel_ (full)": {
+    "prefix": "Rel_",
+    "body": [
+      "Rel_(${1:sourceAlias}, ${2:targetAlias}, ${3:label}, ${4:direction})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_"
+  },
+  "Rel_Access (full)": {
+    "prefix": "Rel_Access",
+    "body": [
+      "Rel_Access(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access"
+  },
+  "Rel_Access_Down (full)": {
+    "prefix": "Rel_Access_Down",
+    "body": [
+      "Rel_Access_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_Down"
+  },
+  "Rel_Access_Left (full)": {
+    "prefix": "Rel_Access_Left",
+    "body": [
+      "Rel_Access_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_Left"
+  },
+  "Rel_Access_Right (full)": {
+    "prefix": "Rel_Access_Right",
+    "body": [
+      "Rel_Access_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_Right"
+  },
+  "Rel_Access_Up (full)": {
+    "prefix": "Rel_Access_Up",
+    "body": [
+      "Rel_Access_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_Up"
+  },
+  "Rel_Access_r (full)": {
+    "prefix": "Rel_Access_r",
+    "body": [
+      "Rel_Access_r(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_r"
+  },
+  "Rel_Access_r_Down (full)": {
+    "prefix": "Rel_Access_r_Down",
+    "body": [
+      "Rel_Access_r_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_r_Down"
+  },
+  "Rel_Access_r_Left (full)": {
+    "prefix": "Rel_Access_r_Left",
+    "body": [
+      "Rel_Access_r_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_r_Left"
+  },
+  "Rel_Access_r_Right (full)": {
+    "prefix": "Rel_Access_r_Right",
+    "body": [
+      "Rel_Access_r_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_r_Right"
+  },
+  "Rel_Access_r_Up (full)": {
+    "prefix": "Rel_Access_r_Up",
+    "body": [
+      "Rel_Access_r_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_r_Up"
+  },
+  "Rel_Access_rw (full)": {
+    "prefix": "Rel_Access_rw",
+    "body": [
+      "Rel_Access_rw(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_rw"
+  },
+  "Rel_Access_rw_Down (full)": {
+    "prefix": "Rel_Access_rw_Down",
+    "body": [
+      "Rel_Access_rw_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_rw_Down"
+  },
+  "Rel_Access_rw_Left (full)": {
+    "prefix": "Rel_Access_rw_Left",
+    "body": [
+      "Rel_Access_rw_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_rw_Left"
+  },
+  "Rel_Access_rw_Right (full)": {
+    "prefix": "Rel_Access_rw_Right",
+    "body": [
+      "Rel_Access_rw_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_rw_Right"
+  },
+  "Rel_Access_rw_Up (full)": {
+    "prefix": "Rel_Access_rw_Up",
+    "body": [
+      "Rel_Access_rw_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_rw_Up"
+  },
+  "Rel_Access_w (full)": {
+    "prefix": "Rel_Access_w",
+    "body": [
+      "Rel_Access_w(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_w"
+  },
+  "Rel_Access_w_Down (full)": {
+    "prefix": "Rel_Access_w_Down",
+    "body": [
+      "Rel_Access_w_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_w_Down"
+  },
+  "Rel_Access_w_Left (full)": {
+    "prefix": "Rel_Access_w_Left",
+    "body": [
+      "Rel_Access_w_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_w_Left"
+  },
+  "Rel_Access_w_Right (full)": {
+    "prefix": "Rel_Access_w_Right",
+    "body": [
+      "Rel_Access_w_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_w_Right"
+  },
+  "Rel_Access_w_Up (full)": {
+    "prefix": "Rel_Access_w_Up",
+    "body": [
+      "Rel_Access_w_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Access_w_Up"
+  },
+  "Rel_Aggregation (full)": {
+    "prefix": "Rel_Aggregation",
+    "body": [
+      "Rel_Aggregation(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Aggregation"
+  },
+  "Rel_Aggregation_Down (full)": {
+    "prefix": "Rel_Aggregation_Down",
+    "body": [
+      "Rel_Aggregation_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Aggregation_Down"
+  },
+  "Rel_Aggregation_Left (full)": {
+    "prefix": "Rel_Aggregation_Left",
+    "body": [
+      "Rel_Aggregation_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Aggregation_Left"
+  },
+  "Rel_Aggregation_Right (full)": {
+    "prefix": "Rel_Aggregation_Right",
+    "body": [
+      "Rel_Aggregation_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Aggregation_Right"
+  },
+  "Rel_Aggregation_Up (full)": {
+    "prefix": "Rel_Aggregation_Up",
+    "body": [
+      "Rel_Aggregation_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Aggregation_Up"
+  },
+  "Rel_Assignment (full)": {
+    "prefix": "Rel_Assignment",
+    "body": [
+      "Rel_Assignment(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Assignment"
+  },
+  "Rel_Assignment_Down (full)": {
+    "prefix": "Rel_Assignment_Down",
+    "body": [
+      "Rel_Assignment_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Assignment_Down"
+  },
+  "Rel_Assignment_Left (full)": {
+    "prefix": "Rel_Assignment_Left",
+    "body": [
+      "Rel_Assignment_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Assignment_Left"
+  },
+  "Rel_Assignment_Right (full)": {
+    "prefix": "Rel_Assignment_Right",
+    "body": [
+      "Rel_Assignment_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Assignment_Right"
+  },
+  "Rel_Assignment_Up (full)": {
+    "prefix": "Rel_Assignment_Up",
+    "body": [
+      "Rel_Assignment_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Assignment_Up"
+  },
+  "Rel_Association (full)": {
+    "prefix": "Rel_Association",
+    "body": [
+      "Rel_Association(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association"
+  },
+  "Rel_Association_Down (full)": {
+    "prefix": "Rel_Association_Down",
+    "body": [
+      "Rel_Association_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_Down"
+  },
+  "Rel_Association_Left (full)": {
+    "prefix": "Rel_Association_Left",
+    "body": [
+      "Rel_Association_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_Left"
+  },
+  "Rel_Association_Right (full)": {
+    "prefix": "Rel_Association_Right",
+    "body": [
+      "Rel_Association_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_Right"
+  },
+  "Rel_Association_Up (full)": {
+    "prefix": "Rel_Association_Up",
+    "body": [
+      "Rel_Association_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_Up"
+  },
+  "Rel_Association_dir (full)": {
+    "prefix": "Rel_Association_dir",
+    "body": [
+      "Rel_Association_dir(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_dir"
+  },
+  "Rel_Association_dir_Down (full)": {
+    "prefix": "Rel_Association_dir_Down",
+    "body": [
+      "Rel_Association_dir_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_dir_Down"
+  },
+  "Rel_Association_dir_Left (full)": {
+    "prefix": "Rel_Association_dir_Left",
+    "body": [
+      "Rel_Association_dir_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_dir_Left"
+  },
+  "Rel_Association_dir_Right (full)": {
+    "prefix": "Rel_Association_dir_Right",
+    "body": [
+      "Rel_Association_dir_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_dir_Right"
+  },
+  "Rel_Association_dir_Up (full)": {
+    "prefix": "Rel_Association_dir_Up",
+    "body": [
+      "Rel_Association_dir_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Association_dir_Up"
+  },
+  "Rel_Composition (full)": {
+    "prefix": "Rel_Composition",
+    "body": [
+      "Rel_Composition(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Composition"
+  },
+  "Rel_Composition_Down (full)": {
+    "prefix": "Rel_Composition_Down",
+    "body": [
+      "Rel_Composition_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Composition_Down"
+  },
+  "Rel_Composition_Left (full)": {
+    "prefix": "Rel_Composition_Left",
+    "body": [
+      "Rel_Composition_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Composition_Left"
+  },
+  "Rel_Composition_Right (full)": {
+    "prefix": "Rel_Composition_Right",
+    "body": [
+      "Rel_Composition_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Composition_Right"
+  },
+  "Rel_Composition_Up (full)": {
+    "prefix": "Rel_Composition_Up",
+    "body": [
+      "Rel_Composition_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Composition_Up"
+  },
+  "Rel_Flow (full)": {
+    "prefix": "Rel_Flow",
+    "body": [
+      "Rel_Flow(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Flow"
+  },
+  "Rel_Flow_Down (full)": {
+    "prefix": "Rel_Flow_Down",
+    "body": [
+      "Rel_Flow_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Flow_Down"
+  },
+  "Rel_Flow_Left (full)": {
+    "prefix": "Rel_Flow_Left",
+    "body": [
+      "Rel_Flow_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Flow_Left"
+  },
+  "Rel_Flow_Right (full)": {
+    "prefix": "Rel_Flow_Right",
+    "body": [
+      "Rel_Flow_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Flow_Right"
+  },
+  "Rel_Flow_Up (full)": {
+    "prefix": "Rel_Flow_Up",
+    "body": [
+      "Rel_Flow_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Flow_Up"
+  },
+  "Rel_Influence (full)": {
+    "prefix": "Rel_Influence",
+    "body": [
+      "Rel_Influence(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Influence"
+  },
+  "Rel_Influence_Down (full)": {
+    "prefix": "Rel_Influence_Down",
+    "body": [
+      "Rel_Influence_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Influence_Down"
+  },
+  "Rel_Influence_Left (full)": {
+    "prefix": "Rel_Influence_Left",
+    "body": [
+      "Rel_Influence_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Influence_Left"
+  },
+  "Rel_Influence_Right (full)": {
+    "prefix": "Rel_Influence_Right",
+    "body": [
+      "Rel_Influence_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Influence_Right"
+  },
+  "Rel_Influence_Up (full)": {
+    "prefix": "Rel_Influence_Up",
+    "body": [
+      "Rel_Influence_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Influence_Up"
+  },
+  "Rel_Realization (full)": {
+    "prefix": "Rel_Realization",
+    "body": [
+      "Rel_Realization(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Realization"
+  },
+  "Rel_Realization_Down (full)": {
+    "prefix": "Rel_Realization_Down",
+    "body": [
+      "Rel_Realization_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Realization_Down"
+  },
+  "Rel_Realization_Left (full)": {
+    "prefix": "Rel_Realization_Left",
+    "body": [
+      "Rel_Realization_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Realization_Left"
+  },
+  "Rel_Realization_Right (full)": {
+    "prefix": "Rel_Realization_Right",
+    "body": [
+      "Rel_Realization_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Realization_Right"
+  },
+  "Rel_Realization_Up (full)": {
+    "prefix": "Rel_Realization_Up",
+    "body": [
+      "Rel_Realization_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Realization_Up"
+  },
+  "Rel_Serving (full)": {
+    "prefix": "Rel_Serving",
+    "body": [
+      "Rel_Serving(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Serving"
+  },
+  "Rel_Serving_Down (full)": {
+    "prefix": "Rel_Serving_Down",
+    "body": [
+      "Rel_Serving_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Serving_Down"
+  },
+  "Rel_Serving_Left (full)": {
+    "prefix": "Rel_Serving_Left",
+    "body": [
+      "Rel_Serving_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Serving_Left"
+  },
+  "Rel_Serving_Right (full)": {
+    "prefix": "Rel_Serving_Right",
+    "body": [
+      "Rel_Serving_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Serving_Right"
+  },
+  "Rel_Serving_Up (full)": {
+    "prefix": "Rel_Serving_Up",
+    "body": [
+      "Rel_Serving_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Serving_Up"
+  },
+  "Rel_Specialization (full)": {
+    "prefix": "Rel_Specialization",
+    "body": [
+      "Rel_Specialization(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Specialization"
+  },
+  "Rel_Specialization_Down (full)": {
+    "prefix": "Rel_Specialization_Down",
+    "body": [
+      "Rel_Specialization_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Specialization_Down"
+  },
+  "Rel_Specialization_Left (full)": {
+    "prefix": "Rel_Specialization_Left",
+    "body": [
+      "Rel_Specialization_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Specialization_Left"
+  },
+  "Rel_Specialization_Right (full)": {
+    "prefix": "Rel_Specialization_Right",
+    "body": [
+      "Rel_Specialization_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Specialization_Right"
+  },
+  "Rel_Specialization_Up (full)": {
+    "prefix": "Rel_Specialization_Up",
+    "body": [
+      "Rel_Specialization_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Specialization_Up"
+  },
+  "Rel_Triggering (full)": {
+    "prefix": "Rel_Triggering",
+    "body": [
+      "Rel_Triggering(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Triggering"
+  },
+  "Rel_Triggering_Down (full)": {
+    "prefix": "Rel_Triggering_Down",
+    "body": [
+      "Rel_Triggering_Down(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Triggering_Down"
+  },
+  "Rel_Triggering_Left (full)": {
+    "prefix": "Rel_Triggering_Left",
+    "body": [
+      "Rel_Triggering_Left(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Triggering_Left"
+  },
+  "Rel_Triggering_Right (full)": {
+    "prefix": "Rel_Triggering_Right",
+    "body": [
+      "Rel_Triggering_Right(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Triggering_Right"
+  },
+  "Rel_Triggering_Up (full)": {
+    "prefix": "Rel_Triggering_Up",
+    "body": [
+      "Rel_Triggering_Up(${1:From}, ${2:To}, ${3:label})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Rel_Triggering_Up"
+  },
+  "Strategy_Capability (full)": {
+    "prefix": "Strategy_Capability",
+    "body": [
+      "Strategy_Capability(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Strategy_Capability"
+  },
+  "Strategy_CourseOfAction (full)": {
+    "prefix": "Strategy_CourseOfAction",
+    "body": [
+      "Strategy_CourseOfAction(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Strategy_CourseOfAction"
+  },
+  "Strategy_Resource (full)": {
+    "prefix": "Strategy_Resource",
+    "body": [
+      "Strategy_Resource(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Strategy_Resource"
+  },
+  "Strategy_ValueStream (full)": {
+    "prefix": "Strategy_ValueStream",
+    "body": [
+      "Strategy_ValueStream(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Strategy_ValueStream"
+  },
+  "Technology_Artifact (full)": {
+    "prefix": "Technology_Artifact",
+    "body": [
+      "Technology_Artifact(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Artifact"
+  },
+  "Technology_Collaboration (full)": {
+    "prefix": "Technology_Collaboration",
+    "body": [
+      "Technology_Collaboration(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Collaboration"
+  },
+  "Technology_CommunicationNetwork (full)": {
+    "prefix": "Technology_CommunicationNetwork",
+    "body": [
+      "Technology_CommunicationNetwork(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_CommunicationNetwork"
+  },
+  "Technology_Device (full)": {
+    "prefix": "Technology_Device",
+    "body": [
+      "Technology_Device(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Device"
+  },
+  "Technology_Event (full)": {
+    "prefix": "Technology_Event",
+    "body": [
+      "Technology_Event(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Event"
+  },
+  "Technology_Function (full)": {
+    "prefix": "Technology_Function",
+    "body": [
+      "Technology_Function(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Function"
+  },
+  "Technology_Interaction (full)": {
+    "prefix": "Technology_Interaction",
+    "body": [
+      "Technology_Interaction(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Interaction"
+  },
+  "Technology_Interface (full)": {
+    "prefix": "Technology_Interface",
+    "body": [
+      "Technology_Interface(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Interface"
+  },
+  "Technology_Node (full)": {
+    "prefix": "Technology_Node",
+    "body": [
+      "Technology_Node(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Node"
+  },
+  "Technology_Path (full)": {
+    "prefix": "Technology_Path",
+    "body": [
+      "Technology_Path(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Path"
+  },
+  "Technology_Process (full)": {
+    "prefix": "Technology_Process",
+    "body": [
+      "Technology_Process(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Process"
+  },
+  "Technology_Service (full)": {
+    "prefix": "Technology_Service",
+    "body": [
+      "Technology_Service(${1:alias}, ${2:label}, ${3:nest}, ${4:special})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_Service"
+  },
+  "Technology_SystemSoftware (full)": {
+    "prefix": "Technology_SystemSoftware",
+    "body": [
+      "Technology_SystemSoftware(${1:alias}, ${2:label}, ${3:nest})"
+    ],
+    "description": "ArchiMate-PlantUML macro: Technology_SystemSoftware"
+  }
+}
